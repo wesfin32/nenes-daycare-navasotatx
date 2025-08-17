@@ -1,0 +1,35 @@
+# dependencies
+/node_modules
+/node_modules - Copy
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.log
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# documentation and scripts (not needed for deployment)
+DEPLOYMENT.md
+FIX_DEPLOYMENT_ERROR.md
+QUICK_DEPLOY.md
+SIMPLE_UPLOAD.md
+START_HERE*.txt
+ULTRA_SIMPLE_DEPLOY.md
+VERCEL_FIX.md
+check-structure.js
+deploy.sh
+git-upload.sh
+netlify.toml
+push-fixes.sh
+*.new
